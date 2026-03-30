@@ -1,0 +1,78 @@
+00:00:00.004166 main     VirtualBox COM Server 7.2.4 r170995 win.amd64 (Oct 17 2025 12:31:09) release log
+00:00:00.004171 main     Log opened 2025-12-12T13:16:00.817493400Z
+00:00:00.004171 main     Build Type: release
+00:00:00.004194 main     OS Product: Windows 11
+00:00:00.004319 main     OS Release: 10.0.26120.3576
+00:00:00.004320 main     OS Service Pack: 
+00:00:00.043691 main     DMI Product Name: HP Laptop 15s-fq5xxx
+00:00:00.062155 main     DMI Product Version:  
+00:00:00.062175 main     Firmware type: UEFI
+00:00:00.062775 main     Secure Boot: Enabled
+00:00:00.062796 main     Host RAM: 7863MB (7.6GB) total, 920MB available
+00:00:00.062801 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.062801 main     Process ID: 19236
+00:00:00.062802 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.062804 main     Windows Features:
+00:00:00.062805 main       Core Isolation (Memory Integrity): ENABLED
+00:00:00.168109          VirtualBox: object creation starts
+00:00:00.168413          Home directory: 'C:\Users\ravin\.VirtualBox'
+00:00:00.168604          Installed Drivers:
+00:00:00.181656          Loading settings file "C:\Users\ravin\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.184887          usbLibGetDevices: Starting USB device enumeration
+00:00:00.213045          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:00:00.213145          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:00:00.215848          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.215894          USB: Unknown USB device detected (idVendor: 0x0408, idProduct: 0x536c)
+00:00:00.215942          USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+00:00:00.335385          HostDnsMonitor: initializing
+00:00:00.354016          HostDnsMonitor: updating information
+00:00:00.354896          HostDnsMonitor: old information
+00:00:00.354899            no server entries
+00:00:00.354900            no domain set
+00:00:00.354900            no search string entries
+00:00:00.354901          HostDnsMonitor: new information
+00:00:00.354902            server 1: 10.23.194.39
+00:00:00.354903            no domain set
+00:00:00.354903            no search string entries
+00:00:00.390268          VD: VDInit finished with VINF_SUCCESS
+00:00:00.397164          Platform architecture set to 'x86'
+00:00:00.400251          Loading settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:00.404116          Platform architecture set to 'x86'
+00:00:00.407616          VirtualBox: object created
+00:00:00.772079          Launched VM: 1320043168 pid: 15452 (0x3c5c) frontend: GUI/Qt name: kali-linux-2025.3-virtualbox-amd64
+00:00:07.887841          Platform architecture set to 'x86'
+00:00:10.279847          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:17.529982          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:17.596000          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Restoring)}, preserve=false aResultDetail=0
+00:00:17.608957          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Restoring)}, preserve=false aResultDetail=0
+00:00:20.071170          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:20.073227          HostDnsMonitorProxy::GetDomainName: no domain set
+00:00:20.073395          HostDnsMonitorProxy::GetNameServers:
+00:00:20.073409            name server 1: 10.23.194.39
+00:00:20.073475          HostDnsMonitorProxy::GetSearchStrings:
+00:00:20.073484            no search string entries
+00:00:27.293615          Saving settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:27.299669          Finished saving settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox"
+00:00:27.425275          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:35.133535          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:37.235854          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:39.663563          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:41.902643          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:00.164937          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:02.903403 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:01:02.916568 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:01:02.917373 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:01:02.918478 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:01:06.260744          Saving settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox" with version "1.19-windows"
+00:01:06.264375          Finished saving settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox"
+00:01:06.325524          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:06.378025          Saving settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox" with version "1.19-windows"
+00:01:06.394124          Finished saving settings file "C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vbox"
+00:01:06.413612          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:06.444474          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+00:01:12.447050 main     VirtualBox: object deletion starts
+00:01:12.447863 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Medium 'C:\Users\ravin\Downloads\kali-linux-2025.3-virtualbox-amd64\kali-linux-2025.3-virtualbox-amd64.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:01:12.457298 main     HostDnsMonitor: shutting down ...
+00:01:12.457460 main     HostDnsMonitor: shut down
+00:01:12.465137 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={2ce10519-3c09-45d8-a12d-e887786146b7} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:01:12.466568 main     VirtualBox: object deleted

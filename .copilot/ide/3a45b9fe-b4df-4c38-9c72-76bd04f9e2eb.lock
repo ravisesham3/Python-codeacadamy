@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-8b25d3ec-bdc3-4c22-9622-b1ee00fa1137.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce f1cba1b0-5332-435b-b418-6e92c73939a5"
+  },
+  "pid": 26408,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1774618998521,
+  "workspaceFolders": [
+    "c:\\Users\\ravin\\OneDrive\\Desktop\\schedule\\EXAM TIMETABLE AND ROOM ALLOCATION USING GENETIC ALGORITHM\\exam-ga-system"
+  ],
+  "isTrusted": true
+}

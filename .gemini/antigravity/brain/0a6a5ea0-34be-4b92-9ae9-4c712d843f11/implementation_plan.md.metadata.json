@@ -1,0 +1,6 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "Detailed architectural plan to modify the GA engine, database models, and hall ticket controllers to support splitting subjects across multiple rooms based on capacity, while preserving correct student-to-room matching on hall tickets.",
+  "updatedAt": "2026-03-28T05:51:41.105831400Z",
+  "requestFeedback": true
+}
